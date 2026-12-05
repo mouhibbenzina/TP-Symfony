@@ -1,0 +1,1 @@
+executer le travail :php -S localhost:8000 -t public

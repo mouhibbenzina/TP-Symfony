@@ -1,0 +1,10 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}{{ article.nom }}{% endblock %}
+
+{% block body %}
+<h1>{{ article.nom }}</h1>
+<p class="text-muted">{{ article.prix }}</p>
+<p>{{ article.categorie.titre }}</p>
+<a href="{{ path('article_list') }}" class="btn btn-secondary">Retour</a>
+{% endblock %}
